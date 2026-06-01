@@ -10,7 +10,7 @@ import {
   FaMapMarkerAlt,
 } from "react-icons/fa";
 
-import "../styles/Style.css";
+import "../styles/style.css";
 
 const Footer = () => {
   return (
