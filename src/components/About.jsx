@@ -35,9 +35,10 @@ export default function About({ dark, setDark }) {
         <h2 className="about-title">About Me</h2>
 
         <p className="about-text">
-          I am a detail-oriented Full Stack Developer who loves transforming complex problems into elegant,
-          user-friendly web applications. With a solid foundation in both frontend design and backend
-          architecture, I build scalable systems that deliver smooth digital experiences.
+          A fourth-year IT Engineering student at RUPP specializing in Full-Stack Web Development, 
+          with proven experience in operational management and team leadership. I excel at building efficient, 
+          end-to-end management systems using modern web technologies, with a strong focus on database organization and security. 
+          My goal is to bridge the gap between technology and business management to create smart, impactful solutions.
         </p>
 
         <p className="about-text">

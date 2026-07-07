@@ -53,7 +53,7 @@ export default function Hero({ dark, setDark }) {
           </h2>
 
           <p className="hero-subtitle">
-            I build modern, scalable, and beautiful web applications.
+            I am a passionate Full Stack Developer building modern web applications.
           </p>
 
           <div className="hero-buttons">
@@ -65,7 +65,7 @@ export default function Hero({ dark, setDark }) {
 
         {/* Right */}
         <div className="hero-image-container">
-          <img src="./assets/1.jpg" alt="Hero Image" className="hero-image" /> 
+          <img src="./assets/person.jpg" alt="Hero Image" className="hero-image" /> 
         </div>
 
       </div>

@@ -4,6 +4,7 @@ import "../styles/Navbar.css";
 
 export default function Navbar({ dark, setDark }) {
   const [active, setActive] = useState("about");
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     const sections = document.querySelectorAll("section");
@@ -24,20 +25,59 @@ export default function Navbar({ dark, setDark }) {
     };
 
     window.addEventListener("scroll", onScroll);
+
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  const closeMenu = () => setMenuOpen(false);
+
   return (
     <nav className="custom-navbar">
-      <a className="navbar-logo" href="#">
+      <a href="#" className="navbar-logo">
         3AM CODING
       </a>
 
-      <div className="navbar-links-container">
-        <a className={`nav-link ${active === "about" ? "active" : ""}`} href="#about">About</a>
-        <a className={`nav-link ${active === "skills" ? "active" : ""}`} href="#skills">Skills</a>
-        <a className={`nav-link ${active === "projects" ? "active" : ""}`} href="#projects">Projects</a>
-        <a className={`nav-link ${active === "contact" ? "active" : ""}`} href="#contact">Contact</a>
+      <div
+        className={`hamburger ${menuOpen ? "active" : ""}`}
+        onClick={() => setMenuOpen(!menuOpen)}
+      >
+        <span />
+        <span />
+        <span />
+      </div>
+
+      <div className={`navbar-links-container ${menuOpen ? "show" : ""}`}>
+        <a
+          href="#about"
+          onClick={closeMenu}
+          className={`nav-link ${active === "about" ? "active" : ""}`}
+        >
+          About
+        </a>
+
+        <a
+          href="#skills"
+          onClick={closeMenu}
+          className={`nav-link ${active === "skills" ? "active" : ""}`}
+        >
+          Skills
+        </a>
+
+        <a
+          href="#projects"
+          onClick={closeMenu}
+          className={`nav-link ${active === "projects" ? "active" : ""}`}
+        >
+          Projects
+        </a>
+
+        <a
+          href="#contact"
+          onClick={closeMenu}
+          className={`nav-link ${active === "contact" ? "active" : ""}`}
+        >
+          Contact
+        </a>
 
         <ThemeToggle dark={dark} setDark={setDark} />
       </div>
